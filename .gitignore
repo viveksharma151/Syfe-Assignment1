@@ -1,0 +1,21 @@
+# gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ide stuff
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# os junk
+.DS_Store
+Thumbs.db
+
+# env
+.env
